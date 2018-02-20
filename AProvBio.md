@@ -1,4 +1,4 @@
-# APorvBio
+# AProvBio
 
 Scientific experiments in bioinformatics are often executed as computational workflows. 
 Following the fundamental science premise of reproducibility, frequently it is necessary to re-run an experiment under the original circumstances in which it was initially run to recognize and validate it.
